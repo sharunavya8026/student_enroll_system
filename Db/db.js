@@ -14,8 +14,6 @@ const db=mysql2.createPool({ // help to maintain multiple connection and definin
     queueLimit: 0
 
 })
-
-
 export const connectDB =async()=>{
     try{
         const connection = await db.getConnection(); // connecting express and mysql
@@ -26,8 +24,6 @@ export const connectDB =async()=>{
         console.error("connection is  esatablished", err);
         process.exit(1);
     }
-
-
 }
 
 export default db;
